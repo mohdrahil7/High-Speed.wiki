@@ -1,6 +1,7 @@
 Welcome to the High-Speed wiki!
 
-**Introduction**:- HSTCP(HighSpeed TCP) is a congestion control algorithm protocol defined in the [RFC 3649](https://tools.ietf.org/html/rfc3649) for Transfer Control Protocol. The HighSpeed TCP which is a modification to TCP's congestion control mechanism and it's proposed for TCP connections that deal with large congestion windows sizes.
+**Introduction**:- HSTCP (HighSpeed TCP) is a congestion control algorithm protocol defined in the [RFC 3649](https://tools.ietf.org/html/rfc3649) for Transfer Control Protocol. The HighSpeed TCP which is a modification to TCP's congestion control mechanism and it's proposed for TCP connections that deal with 
+large congestion windows sizes.
 
 Some of the characteristics of the standard TCP are as follows
 
