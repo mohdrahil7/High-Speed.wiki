@@ -32,3 +32,6 @@ Remember 2 imp formula :
   b(cwnd) = High_Decrease
 
   a(cwnd) = High_Window<sup>2</sup> \* High_P \* 2 \* b(w )/(2 − b(w ))
+
+
+[Graph comparison: HSTCP in Linux vs HSTCP in ns3](https://github.com/mohdrahil7/High-Speed/wiki/Graph-comparison:-HSTCP-in-Linux-vs-HSTCP-in-ns3)
