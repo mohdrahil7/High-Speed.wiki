@@ -12,3 +12,6 @@
         b(w) = (High_Decrease - 0.5) (log(w)-log(W)) / (log(W_1)-log(W)) + 0.5,
 
    for W = Low_window and W_1 = High_window.
+
+
+[Variables in HSTCP](https://github.com/mohdrahil7/High-Speed/wiki/Variables-in-HSTCP)
