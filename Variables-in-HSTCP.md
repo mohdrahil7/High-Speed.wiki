@@ -6,3 +6,6 @@ Important variables used in the algorithm are:
 *  High_Window = 83000 segments.
 *  High_P=10 −7
 *  High_Decrease =0.1 (ie decrease by 10%)
+
+
+[Psedu Code](https://github.com/mohdrahil7/High-Speed/wiki/Pseudo-Code)
