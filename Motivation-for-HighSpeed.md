@@ -21,6 +21,8 @@
   Ref. [RFC 3649](https://tools.ietf.org/html/rfc3649)
 
 
+[How is TCP is different from HSTCP](https://github.com/mohdrahil7/High-Speed/wiki/_new)
+
 
 
 
