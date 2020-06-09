@@ -13,6 +13,9 @@ find code here-
 3. Graph after implementing Timeout patch
 ![after timeout patch](https://raw.githubusercontent.com/mohdrahil7/High-Speed/master/Results/Cwnd%20after%20implementing%20time_out%20patch(100s).png)
 
+
 all graphs are in the result folder of this repository 
 
+
+[Problems with HSCP](https://github.com/mohdrahil7/High-Speed/wiki/Problems-with-HSTCP)
 
